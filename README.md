@@ -11,4 +11,5 @@ and adds up: 180 g wax plus 18 g fragrance (10 percent, split
 6/5/4/3 across the four notes) pours 198 g into one 240 ml jar
 with a CD-10 wick. Steps give melt, fragrance and pour
 temperatures, a held-back top-up for sinkholes, a 10-day cure,
-and a specific burn-safety note. Under 1000 characters.
+and a specific burn-safety note. Under 1000 characters, with a
+held-back top-up step so a first-timer can fix sinkholes.
