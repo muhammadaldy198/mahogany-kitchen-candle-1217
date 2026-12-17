@@ -1,3 +1,5 @@
+# Kitchen candle entry: writes the recipe text to entry.txt.
+# Amounts are weighed in grams and sum exactly; see NOTES.md.
 import os
 
 TEXT = """Mahogany Teakwood inspired-by kitchen candle (original blend, public notes only)
